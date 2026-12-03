@@ -5,7 +5,6 @@
     "A language, closer to you.": "A language, closer to you.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.",
     "Explore the experience": "Explore the experience",
-    "Coming to iPhone, iPad & Mac": "Coming to iPhone, iPad & Mac",
     "A moment in Japanese": "A moment in Japanese",
     "Sunlight filtering through the leaves.": "Sunlight filtering through the leaves.",
     "From a word to a world.": "From a word to a world.",
@@ -19,7 +18,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "Return to what you have learned with daily practice and reviews that fit your routine.",
     "Follow your curiosity.": "Follow your curiosity.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "Explore word lists, Japanese levels and the language you want to learn next.",
-    "App preview · Development version": "App preview · Development version",
     "Made for the way you learn.": "Made for the way you learn.",
     "Listen with context.": "Listen with context.",
     "Keep useful words close.": "Keep useful words close.",
@@ -65,7 +63,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "This invite link looks incomplete. Ask your friend to share it again.",
     "Updated October 12, 2026": "Updated October 12, 2026",
     "Shared wordbook and invite links": "Shared wordbook and invite links",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.",
+    "Available on iPhone, iPad & Mac": "Available on iPhone, iPad & Mac",
+    "Now on the App Store": "Now on the App Store",
+    "App preview": "App preview"
   },
   "ja": {
     "A little language.": "少しずつ、言葉を。",
@@ -73,7 +74,6 @@
     "A language, closer to you.": "言葉を、もっと身近に。",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "耳にする言葉。意味がわかる一文。自分の言葉で交わす会話。日本語を、あなたの日常に。",
     "Explore the experience": "使い心地を見てみる",
-    "Coming to iPhone, iPad & Mac": "iPhone・iPad・Mac に近日登場",
     "A moment in Japanese": "日本語にふれるひととき",
     "Sunlight filtering through the leaves.": "葉の間からこぼれる日の光。",
     "From a word to a world.": "ひとつの言葉から、広がる世界へ。",
@@ -87,7 +87,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "暮らしのリズムに合った練習と復習で、学んだ言葉をもう一度。",
     "Follow your curiosity.": "気になることから、広げよう。",
     "Explore word lists, Japanese levels and the language you want to learn next.": "単語集や日本語のレベルを見ながら、次に学びたい言語を探しましょう。",
-    "App preview · Development version": "アプリのプレビュー · 開発中の画面",
     "Made for the way you learn.": "あなたの学び方に寄り添う。",
     "Listen with context.": "文脈とともに、聞く。",
     "Keep useful words close.": "使える言葉を、いつもそばに。",
@@ -133,7 +132,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "この招待リンクは途中で切れているようです。もう一度共有してもらってください。",
     "Updated October 12, 2026": "更新日：2026 年 10 月 12 日",
     "Shared wordbook and invite links": "単語帳と招待のリンク",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaiaアプリの単語帳・招待リンク（kotobaia.com/d/、kotobaia.com/f/）は、単語リストや招待コードを「#」より後ろに入れています。プレビューを表示するため、その部分はお使いの端末上でブラウザが読み取ります。ブラウザはこの部分をウェブサイトに送信しないため、GitHubやSunimoriに届くことはありません。"
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaiaアプリの単語帳・招待リンク（kotobaia.com/d/、kotobaia.com/f/）は、単語リストや招待コードを「#」より後ろに入れています。プレビューを表示するため、その部分はお使いの端末上でブラウザが読み取ります。ブラウザはこの部分をウェブサイトに送信しないため、GitHubやSunimoriに届くことはありません。",
+    "Available on iPhone, iPad & Mac": "iPhone・iPad・Mac で配信中",
+    "Now on the App Store": "App Storeで配信中",
+    "App preview": "アプリのプレビュー"
   },
   "ko": {
     "A little language.": "조금씩 배우는 언어.",
@@ -141,7 +143,6 @@
     "A language, closer to you.": "언어를 더 가까이.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "귀에 들어오는 단어. 뜻이 이해되는 문장. 내 말로 이어가는 대화. 일본어가 일상의 일부가 되도록.",
     "Explore the experience": "앱 둘러보기",
-    "Coming to iPhone, iPad & Mac": "iPhone, iPad, Mac에 곧 출시됩니다",
     "A moment in Japanese": "일본어와 함께하는 잠깐의 시간",
     "Sunlight filtering through the leaves.": "나뭇잎 사이로 스며드는 햇빛.",
     "From a word to a world.": "단어 하나에서 더 넓은 세상으로.",
@@ -155,7 +156,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "일상에 맞는 매일의 연습과 복습으로 배운 내용을 다시 만나 보세요.",
     "Follow your curiosity.": "호기심을 따라가 보세요.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "단어장과 일본어 수준별 학습을 살펴보고, 다음에 배우고 싶은 언어를 찾아보세요.",
-    "App preview · Development version": "앱 미리보기 · 개발 중인 버전",
     "Made for the way you learn.": "나의 학습 방식에 맞게.",
     "Listen with context.": "맥락과 함께 들어 보세요.",
     "Keep useful words close.": "쓸모 있는 단어를 가까이.",
@@ -201,7 +201,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "초대 링크가 잘린 것 같아요. 친구에게 다시 공유해 달라고 해 주세요.",
     "Updated October 12, 2026": "업데이트: 2026년 10월 12일",
     "Shared wordbook and invite links": "단어장·초대 링크",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaia 앱의 단어장·초대 링크(kotobaia.com/d/, kotobaia.com/f/)는 단어 목록이나 초대 코드를 '#' 뒤에 담고 있습니다. 미리보기를 위해 이 부분은 사용자의 기기에서 브라우저가 읽습니다. 브라우저는 이 부분을 웹사이트로 보내지 않으므로 GitHub나 Sunimori에 전달되지 않습니다."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaia 앱의 단어장·초대 링크(kotobaia.com/d/, kotobaia.com/f/)는 단어 목록이나 초대 코드를 '#' 뒤에 담고 있습니다. 미리보기를 위해 이 부분은 사용자의 기기에서 브라우저가 읽습니다. 브라우저는 이 부분을 웹사이트로 보내지 않으므로 GitHub나 Sunimori에 전달되지 않습니다.",
+    "Available on iPhone, iPad & Mac": "iPhone, iPad, Mac에서 이용 가능",
+    "Now on the App Store": "지금 App Store에서 만나보세요",
+    "App preview": "앱 미리보기"
   },
   "zh-Hans": {
     "A little language.": "学一点语言。",
@@ -209,7 +212,6 @@
     "A language, closer to you.": "让语言，走近你的生活。",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "听见一个词，读懂一句话，把一段对话变成自己的表达。让日语，成为日常的一部分。",
     "Explore the experience": "探索使用体验",
-    "Coming to iPhone, iPad & Mac": "即将登陆 iPhone、iPad 和 Mac",
     "A moment in Japanese": "片刻日语时光",
     "Sunlight filtering through the leaves.": "阳光穿过树叶，洒下点点光影。",
     "From a word to a world.": "从一个词，走向一个世界。",
@@ -223,7 +225,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "用适合日常节奏的练习与复习，重新遇见学过的内容。",
     "Follow your curiosity.": "跟着好奇心，继续探索。",
     "Explore word lists, Japanese levels and the language you want to learn next.": "浏览词库、日语等级，发现下一门想学的语言。",
-    "App preview · Development version": "应用预览 · 开发中版本",
     "Made for the way you learn.": "为你的学习方式而设计。",
     "Listen with context.": "在语境里，听懂语言。",
     "Keep useful words close.": "把有用的词，留在身边。",
@@ -269,7 +270,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "这条邀请链接好像不完整，请让好友重新分享一次。",
     "Updated October 12, 2026": "更新日期：2026 年 10 月 12 日",
     "Shared wordbook and invite links": "单词本与邀请链接",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaia App 生成的单词本链接和邀请链接（kotobaia.com/d/、kotobaia.com/f/）把单词列表或邀请码放在「#」后面。为了显示预览，这部分由你设备上的浏览器读取；浏览器不会把它发送给网站，因此它不会到达 GitHub 或 Sunimori。"
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaia App 生成的单词本链接和邀请链接（kotobaia.com/d/、kotobaia.com/f/）把单词列表或邀请码放在「#」后面。为了显示预览，这部分由你设备上的浏览器读取；浏览器不会把它发送给网站，因此它不会到达 GitHub 或 Sunimori。",
+    "Available on iPhone, iPad & Mac": "现已登陆 iPhone、iPad 和 Mac",
+    "Now on the App Store": "现已在 App Store 上线",
+    "App preview": "App 预览"
   },
   "zh-Hant": {
     "A little language.": "學一點語言。",
@@ -277,7 +281,6 @@
     "A language, closer to you.": "讓語言，走近你的生活。",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "聽見一個詞，讀懂一句話，把一段對話變成自己的表達。讓日語，成為日常的一部分。",
     "Explore the experience": "探索使用體驗",
-    "Coming to iPhone, iPad & Mac": "即將登上 iPhone、iPad 和 Mac",
     "A moment in Japanese": "片刻日語時光",
     "Sunlight filtering through the leaves.": "陽光穿過樹葉，灑下點點光影。",
     "From a word to a world.": "從一個詞，走向一個世界。",
@@ -291,7 +294,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "用適合日常節奏的練習與複習，重新遇見學過的內容。",
     "Follow your curiosity.": "跟著好奇心，繼續探索。",
     "Explore word lists, Japanese levels and the language you want to learn next.": "瀏覽詞庫、日語程度分級，發現下一門想學的語言。",
-    "App preview · Development version": "App 預覽 · 開發中版本",
     "Made for the way you learn.": "為你的學習方式而設計。",
     "Listen with context.": "在語境裡，聽懂語言。",
     "Keep useful words close.": "把實用的詞，留在身邊。",
@@ -337,7 +339,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "這條邀請連結好像不完整，請讓好友重新分享一次。",
     "Updated October 12, 2026": "更新日期：2026 年 10 月 12 日",
     "Shared wordbook and invite links": "單字本與邀請連結",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaia App 生成的單字本連結和邀請連結（kotobaia.com/d/、kotobaia.com/f/）把單字列表或邀請碼放在「#」後面。為了顯示預覽，這部分由你裝置上的瀏覽器讀取；瀏覽器不會把它傳送給網站，因此它不會到達 GitHub 或 Sunimori。"
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Kotobaia App 生成的單字本連結和邀請連結（kotobaia.com/d/、kotobaia.com/f/）把單字列表或邀請碼放在「#」後面。為了顯示預覽，這部分由你裝置上的瀏覽器讀取；瀏覽器不會把它傳送給網站，因此它不會到達 GitHub 或 Sunimori。",
+    "Available on iPhone, iPad & Mac": "現已登陸 iPhone、iPad 與 Mac",
+    "Now on the App Store": "現已在 App Store 上架",
+    "App preview": "App 預覽"
   },
   "es": {
     "A little language.": "Unas pocas palabras.",
@@ -345,7 +350,6 @@
     "A language, closer to you.": "Un idioma, más cerca de ti.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "Una palabra que escuchas. Una frase que entiendes. Una conversación que haces tuya. Deja que el japonés forme parte de tu día a día.",
     "Explore the experience": "Descubre la experiencia",
-    "Coming to iPhone, iPad & Mac": "Próximamente en iPhone, iPad y Mac",
     "A moment in Japanese": "Un momento en japonés",
     "Sunlight filtering through the leaves.": "La luz del sol se filtra entre las hojas.",
     "From a word to a world.": "De una palabra a un mundo.",
@@ -359,7 +363,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "Vuelve a lo aprendido con prácticas diarias y repasos que encajan en tu rutina.",
     "Follow your curiosity.": "Sigue tu curiosidad.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "Explora listas de vocabulario, niveles de japonés y el idioma que quieres aprender después.",
-    "App preview · Development version": "Vista previa de la app · Versión en desarrollo",
     "Made for the way you learn.": "Pensado para tu forma de aprender.",
     "Listen with context.": "Escucha en contexto.",
     "Keep useful words close.": "Ten cerca las palabras útiles.",
@@ -405,7 +408,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "Parece que el enlace de invitación está incompleto. Pide a tu amigo que lo comparta de nuevo.",
     "Updated October 12, 2026": "Actualizado el 12 de octubre de 2026",
     "Shared wordbook and invite links": "Enlaces de listas de palabras e invitaciones",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Los enlaces de listas e invitaciones de la app Kotobaia (kotobaia.com/d/ y kotobaia.com/f/) llevan la lista de palabras o el código de invitación después del signo «#». Tu navegador lee esa parte en tu dispositivo para mostrar la vista previa. Los navegadores no la envían al sitio web, así que nunca llega a GitHub ni a Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Los enlaces de listas e invitaciones de la app Kotobaia (kotobaia.com/d/ y kotobaia.com/f/) llevan la lista de palabras o el código de invitación después del signo «#». Tu navegador lee esa parte en tu dispositivo para mostrar la vista previa. Los navegadores no la envían al sitio web, así que nunca llega a GitHub ni a Sunimori.",
+    "Available on iPhone, iPad & Mac": "Disponible para iPhone, iPad y Mac",
+    "Now on the App Store": "Ya disponible en el App Store",
+    "App preview": "Vista previa de la app"
   },
   "fr": {
     "A little language.": "Quelques mots.",
@@ -413,7 +419,6 @@
     "A language, closer to you.": "Une langue, plus proche de vous.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "Un mot que vous entendez. Une phrase que vous comprenez. Une conversation que vous faites vôtre. Faites entrer le japonais dans votre quotidien.",
     "Explore the experience": "Découvrir l’expérience",
-    "Coming to iPhone, iPad & Mac": "Bientôt sur iPhone, iPad et Mac",
     "A moment in Japanese": "Un instant en japonais",
     "Sunlight filtering through the leaves.": "La lumière du soleil filtre à travers les feuilles.",
     "From a word to a world.": "D’un mot à tout un monde.",
@@ -427,7 +432,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "Retrouvez ce que vous avez appris grâce à des exercices quotidiens et des révisions adaptés à votre rythme.",
     "Follow your curiosity.": "Suivez votre curiosité.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "Explorez les listes de vocabulaire, les niveaux de japonais et la langue que vous aimeriez apprendre ensuite.",
-    "App preview · Development version": "Aperçu de l’app · Version en développement",
     "Made for the way you learn.": "Pensé pour votre façon d’apprendre.",
     "Listen with context.": "Écoutez en contexte.",
     "Keep useful words close.": "Gardez les mots utiles à portée de main.",
@@ -473,7 +477,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "Ce lien d’invitation semble incomplet. Demandez à votre ami de le partager à nouveau.",
     "Updated October 12, 2026": "Mise à jour le 12 octobre 2026",
     "Shared wordbook and invite links": "Liens de carnets et d’invitation",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Les liens de carnets et d’invitation de l’app Kotobaia (kotobaia.com/d/ et kotobaia.com/f/) contiennent la liste de mots ou le code d’invitation après le signe « # ». Votre navigateur lit cette partie sur votre appareil pour afficher l’aperçu. Les navigateurs ne l’envoient pas au site, elle ne parvient donc jamais à GitHub ni à Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Les liens de carnets et d’invitation de l’app Kotobaia (kotobaia.com/d/ et kotobaia.com/f/) contiennent la liste de mots ou le code d’invitation après le signe « # ». Votre navigateur lit cette partie sur votre appareil pour afficher l’aperçu. Les navigateurs ne l’envoient pas au site, elle ne parvient donc jamais à GitHub ni à Sunimori.",
+    "Available on iPhone, iPad & Mac": "Disponible sur iPhone, iPad et Mac",
+    "Now on the App Store": "Disponible sur l’App Store",
+    "App preview": "Aperçu de l’app"
   },
   "de": {
     "A little language.": "Ein paar Worte.",
@@ -481,7 +488,6 @@
     "A language, closer to you.": "Eine Sprache, die dir näherkommt.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "Ein Wort, das du hörst. Ein Satz, den du verstehst. Ein Gespräch, das du mit deinen eigenen Worten führst. Lass Japanisch Teil deines Alltags werden.",
     "Explore the experience": "Die App entdecken",
-    "Coming to iPhone, iPad & Mac": "Bald für iPhone, iPad und Mac",
     "A moment in Japanese": "Ein Moment auf Japanisch",
     "Sunlight filtering through the leaves.": "Sonnenlicht, das durch die Blätter fällt.",
     "From a word to a world.": "Von einem Wort in eine neue Welt.",
@@ -495,7 +501,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "Frische Gelerntes mit täglichen Übungen und Wiederholungen auf, die in deinen Alltag passen.",
     "Follow your curiosity.": "Folge deiner Neugier.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "Entdecke Wortlisten, Japanisch nach Sprachniveau und die Sprache, die du als Nächstes lernen möchtest.",
-    "App preview · Development version": "App-Vorschau · Entwicklungsversion",
     "Made for the way you learn.": "Für deine Art zu lernen.",
     "Listen with context.": "Höre im Zusammenhang.",
     "Keep useful words close.": "Behalte nützliche Wörter in Reichweite.",
@@ -541,7 +546,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "Dieser Einladungslink scheint unvollständig zu sein. Bitte lass ihn dir noch einmal schicken.",
     "Updated October 12, 2026": "Aktualisiert am 12. Oktober 2026",
     "Shared wordbook and invite links": "Links zu Wortlisten und Einladungen",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Wortlisten- und Einladungslinks aus der Kotobaia-App (kotobaia.com/d/ und kotobaia.com/f/) enthalten die Wortliste bzw. den Einladungscode nach dem „#“-Zeichen. Dein Browser liest diesen Teil auf deinem Gerät, um die Vorschau anzuzeigen. Browser senden ihn nicht an die Website, daher erreicht er weder GitHub noch Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Wortlisten- und Einladungslinks aus der Kotobaia-App (kotobaia.com/d/ und kotobaia.com/f/) enthalten die Wortliste bzw. den Einladungscode nach dem „#“-Zeichen. Dein Browser liest diesen Teil auf deinem Gerät, um die Vorschau anzuzeigen. Browser senden ihn nicht an die Website, daher erreicht er weder GitHub noch Sunimori.",
+    "Available on iPhone, iPad & Mac": "Für iPhone, iPad und Mac erhältlich",
+    "Now on the App Store": "Jetzt im App Store",
+    "App preview": "App-Vorschau"
   },
   "pt-BR": {
     "A little language.": "Algumas palavras.",
@@ -549,7 +557,6 @@
     "A language, closer to you.": "Um idioma, mais perto de você.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "Uma palavra que você ouve. Uma frase que você entende. Uma conversa com o seu jeito de falar. Deixe o japonês fazer parte do seu dia a dia.",
     "Explore the experience": "Explore a experiência",
-    "Coming to iPhone, iPad & Mac": "Em breve para iPhone, iPad e Mac",
     "A moment in Japanese": "Um momento em japonês",
     "Sunlight filtering through the leaves.": "A luz do sol passa entre as folhas.",
     "From a word to a world.": "De uma palavra a um mundo.",
@@ -563,7 +570,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "Retome o que aprendeu com práticas diárias e revisões que se encaixam na sua rotina.",
     "Follow your curiosity.": "Siga sua curiosidade.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "Explore listas de palavras, níveis de japonês e o próximo idioma que você quer aprender.",
-    "App preview · Development version": "Prévia do app · Versão em desenvolvimento",
     "Made for the way you learn.": "Feito para o seu jeito de aprender.",
     "Listen with context.": "Ouça com contexto.",
     "Keep useful words close.": "Tenha palavras úteis por perto.",
@@ -609,7 +615,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "Este link de convite parece incompleto. Peça ao seu amigo para compartilhá-lo de novo.",
     "Updated October 12, 2026": "Atualizado em 12 de outubro de 2026",
     "Shared wordbook and invite links": "Links de listas de palavras e convites",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Os links de listas e convites do app Kotobaia (kotobaia.com/d/ e kotobaia.com/f/) levam a lista de palavras ou o código de convite depois do sinal “#”. Seu navegador lê essa parte no seu dispositivo para mostrar a prévia. Os navegadores não a enviam ao site, então ela nunca chega ao GitHub nem à Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Os links de listas e convites do app Kotobaia (kotobaia.com/d/ e kotobaia.com/f/) levam a lista de palavras ou o código de convite depois do sinal “#”. Seu navegador lê essa parte no seu dispositivo para mostrar a prévia. Os navegadores não a enviam ao site, então ela nunca chega ao GitHub nem à Sunimori.",
+    "Available on iPhone, iPad & Mac": "Disponível para iPhone, iPad e Mac",
+    "Now on the App Store": "Já disponível na App Store",
+    "App preview": "Prévia do app"
   },
   "it": {
     "A little language.": "Qualche parola.",
@@ -617,7 +626,6 @@
     "A language, closer to you.": "Una lingua, più vicina a te.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "Una parola che ascolti. Una frase che capisci. Una conversazione che fai tua. Lascia che il giapponese entri nella tua quotidianità.",
     "Explore the experience": "Scopri l’esperienza",
-    "Coming to iPhone, iPad & Mac": "In arrivo su iPhone, iPad e Mac",
     "A moment in Japanese": "Un momento in giapponese",
     "Sunlight filtering through the leaves.": "La luce del sole filtra tra le foglie.",
     "From a word to a world.": "Da una parola a un mondo.",
@@ -631,7 +639,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "Ritrova ciò che hai imparato con esercizi quotidiani e ripassi adatti alla tua routine.",
     "Follow your curiosity.": "Segui la tua curiosità.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "Esplora raccolte di vocaboli, livelli di giapponese e la prossima lingua che vuoi imparare.",
-    "App preview · Development version": "Anteprima dell’app · Versione in sviluppo",
     "Made for the way you learn.": "Pensato per il tuo modo di imparare.",
     "Listen with context.": "Ascolta nel contesto.",
     "Keep useful words close.": "Tieni vicine le parole utili.",
@@ -677,7 +684,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "Questo link di invito sembra incompleto. Chiedi al tuo amico di condividerlo di nuovo.",
     "Updated October 12, 2026": "Aggiornato il 12 ottobre 2026",
     "Shared wordbook and invite links": "Link a liste di parole e inviti",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "I link alle liste di parole e agli inviti dell’app Kotobaia (kotobaia.com/d/ e kotobaia.com/f/) contengono la lista o il codice di invito dopo il segno «#». Il browser legge questa parte sul tuo dispositivo per mostrare l’anteprima. I browser non la inviano al sito, quindi non arriva mai a GitHub né a Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "I link alle liste di parole e agli inviti dell’app Kotobaia (kotobaia.com/d/ e kotobaia.com/f/) contengono la lista o il codice di invito dopo il segno «#». Il browser legge questa parte sul tuo dispositivo per mostrare l’anteprima. I browser non la inviano al sito, quindi non arriva mai a GitHub né a Sunimori.",
+    "Available on iPhone, iPad & Mac": "Disponibile per iPhone, iPad e Mac",
+    "Now on the App Store": "Ora disponibile su App Store",
+    "App preview": "Anteprima dell’app"
   },
   "ru": {
     "A little language.": "Несколько слов.",
@@ -685,7 +695,6 @@
     "A language, closer to you.": "Язык становится ближе.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "Слово, которое вы слышите. Предложение, которое вы понимаете. Разговор, в котором вы находите свои слова. Пусть японский станет частью вашей повседневной жизни.",
     "Explore the experience": "Познакомиться с приложением",
-    "Coming to iPhone, iPad & Mac": "Скоро на iPhone, iPad и Mac",
     "A moment in Japanese": "Мгновение на японском",
     "Sunlight filtering through the leaves.": "Солнечный свет пробивается сквозь листья.",
     "From a word to a world.": "От одного слова — к целому миру.",
@@ -699,7 +708,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "Возвращайтесь к изученному с ежедневными упражнениями и повторением в удобном для вас ритме.",
     "Follow your curiosity.": "Следуйте за любопытством.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "Изучайте подборки слов и уровни японского, находите язык, который захотите учить следующим.",
-    "App preview · Development version": "Предпросмотр приложения · Версия в разработке",
     "Made for the way you learn.": "Для вашего способа учиться.",
     "Listen with context.": "Слушайте в контексте.",
     "Keep useful words close.": "Держите полезные слова под рукой.",
@@ -745,7 +753,10 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "Похоже, ссылка-приглашение неполная. Попросите друга поделиться ещё раз.",
     "Updated October 12, 2026": "Обновлено 12 октября 2026 г.",
     "Shared wordbook and invite links": "Ссылки на списки слов и приглашения",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Ссылки на списки слов и приглашения из приложения Kotobaia (kotobaia.com/d/ и kotobaia.com/f/) содержат список слов или код приглашения после знака «#». Браузер читает эту часть на вашем устройстве, чтобы показать предпросмотр. Браузеры не отправляют её сайту, поэтому она не попадает ни в GitHub, ни в Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "Ссылки на списки слов и приглашения из приложения Kotobaia (kotobaia.com/d/ и kotobaia.com/f/) содержат список слов или код приглашения после знака «#». Браузер читает эту часть на вашем устройстве, чтобы показать предпросмотр. Браузеры не отправляют её сайту, поэтому она не попадает ни в GitHub, ни в Sunimori.",
+    "Available on iPhone, iPad & Mac": "Доступно для iPhone, iPad и Mac",
+    "Now on the App Store": "Уже в App Store",
+    "App preview": "Экран приложения"
   },
   "ar": {
     "A little language.": "بضع كلمات.",
@@ -753,7 +764,6 @@
     "A language, closer to you.": "لغة أقرب إليك.",
     "A word you hear. A sentence you understand. A conversation you make your own. Let Japanese become part of your everyday.": "كلمة تسمعها. جملة تفهمها. محادثة تعبّر فيها بأسلوبك. دع اليابانية تصبح جزءًا من يومك.",
     "Explore the experience": "اكتشف التجربة",
-    "Coming to iPhone, iPad & Mac": "قريبًا على iPhone وiPad وMac",
     "A moment in Japanese": "لحظة مع اليابانية",
     "Sunlight filtering through the leaves.": "ضوء الشمس يتسلّل بين الأوراق.",
     "From a word to a world.": "من كلمة إلى عالم.",
@@ -767,7 +777,6 @@
     "Return to what you have learned with daily practice and reviews that fit your routine.": "عُد إلى ما تعلّمته مع تمارين يومية ومراجعات تناسب روتينك.",
     "Follow your curiosity.": "اتبع فضولك.",
     "Explore word lists, Japanese levels and the language you want to learn next.": "استكشف قوائم الكلمات ومستويات اليابانية واللغة التي تريد تعلّمها لاحقًا.",
-    "App preview · Development version": "معاينة التطبيق · نسخة قيد التطوير",
     "Made for the way you learn.": "مصمّم ليناسب طريقتك في التعلّم.",
     "Listen with context.": "استمع ضمن السياق.",
     "Keep useful words close.": "أبقِ الكلمات المفيدة قريبة منك.",
@@ -813,6 +822,9 @@
     "This invite link looks incomplete. Ask your friend to share it again.": "يبدو أن رابط الدعوة هذا غير مكتمل. اطلب من صديقك مشاركته مرة أخرى.",
     "Updated October 12, 2026": "آخر تحديث: 12 أكتوبر 2026",
     "Shared wordbook and invite links": "روابط قوائم الكلمات والدعوات",
-    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "تحمل روابط قوائم الكلمات والدعوات من تطبيق Kotobaia ‏(kotobaia.com/d/ وkotobaia.com/f/) قائمة الكلمات أو رمز الدعوة بعد العلامة «#». يقرأ متصفحك هذا الجزء على جهازك لعرض المعاينة. لا ترسله المتصفحات إلى الموقع، لذلك لا يصل أبدًا إلى GitHub أو Sunimori."
+    "Wordbook and invite links from the Kotobaia app (kotobaia.com/d/ and kotobaia.com/f/) carry the word list or invite code after the “#” sign. Your browser reads that part on your device to show the preview. Browsers do not send it to the website, so it never reaches GitHub or Sunimori.": "تحمل روابط قوائم الكلمات والدعوات من تطبيق Kotobaia ‏(kotobaia.com/d/ وkotobaia.com/f/) قائمة الكلمات أو رمز الدعوة بعد العلامة «#». يقرأ متصفحك هذا الجزء على جهازك لعرض المعاينة. لا ترسله المتصفحات إلى الموقع، لذلك لا يصل أبدًا إلى GitHub أو Sunimori.",
+    "Available on iPhone, iPad & Mac": "متوفر على iPhone وiPad وMac",
+    "Now on the App Store": "متوفر الآن على App Store",
+    "App preview": "معاينة التطبيق"
   }
 }
