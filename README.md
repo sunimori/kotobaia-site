@@ -1,6 +1,6 @@
 # Kotobaia
 
-The official Kotobaia website by Sunimori. Static, accessible and available in 12 languages, including Arabic with right-to-left layout. The app is presented as preparing for launch.
+The official Kotobaia website by Sunimori. Static, accessible and available in 12 languages, including Arabic with right-to-left layout. Kotobaia is available on the App Store for iPhone, iPad and Mac (`https://apps.apple.com/app/id6797514438`, confirmed live through Apple's public lookup on 2026-12-03); the home page links to it.
 
 ## Content
 
