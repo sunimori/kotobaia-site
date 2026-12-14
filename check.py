@@ -102,7 +102,7 @@ if re.search(r'navigator\.languages?\b', (DIST / 'app.js').read_text(encoding='u
 for path in DIST.rglob('*'):
     if path.is_symlink():
         errors.append(f'Publishable directory contains a symlink: {path.name}')
-    if path.is_file() and path.suffix not in {'.html','.css','.js','.png','.jpg','.xml','.txt',''}:
+    if path.is_file() and path.suffix not in {'.html','.css','.js','.png','.jpg','.webp','.ttf','.woff2','.xml','.txt',''}:
         errors.append(f'Unexpected public file type: {path.name}')
     if path.is_file() and path.suffix in {'.html','.css','.js'}:
         text = path.read_text(encoding='utf-8')

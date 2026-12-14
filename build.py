@@ -104,3 +104,12 @@ if extra.exists():
     for locale in dictionaries: dictionaries[locale].update(additions[locale])
 (DIST/'locales.js').write_text('window.KOTOBAIA_TRANSLATIONS = '+json.dumps(dictionaries,ensure_ascii=False,separators=(',',':'))+';\n', encoding='utf-8')
 print('Built Kotobaia homepage, four supporting pages, share/invite pages, 404, sitemap, app-site association and translations.')
+
+# Keep the static product document as a fallback. The localized, interactive
+# homepage ships with its own runtime. Other routes retain the site scripts.
+landing = DIST / 'index.html'
+markup = landing.read_text(encoding='utf-8')
+import re
+markup, count = re.subn(r'<script [^>]*src="/(?:locales|app)\.js[^"]*"[^>]*></script>', '', markup)
+assert count == 2, 'Review homepage script tags before replacing them'
+landing.write_text(markup.replace('</head>', '<link rel="preload" as="image" href="/showcase/cover.webp"><link rel="stylesheet" data-showcase media="not all" href="/showcase/home.css"><script src="/showcase/home.js" defer></script></head>'), encoding='utf-8')
