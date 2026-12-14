@@ -14,22 +14,29 @@ def t(text, tag='span', cls=''):
 app_store = 'https://apps.apple.com/app/id6797514438'
 arrow = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.5"/></svg>'
 globe = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>'
-languages = [('en','English','English'),('ja','日本語','Japanese'),('ko','한국어','Korean'),('zh-Hans','简体中文','Simplified Chinese'),('zh-Hant','繁體中文','Traditional Chinese'),('es','Español','Spanish'),('fr','Français','French'),('de','Deutsch','German'),('pt-BR','Português','Portuguese'),('it','Italiano','Italian'),('ru','Русский','Russian'),('ar','العربية','Arabic')]
+chevron = '<svg class="chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+check = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 12 5 5L20 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+# Shared Sunimori language menu: the same order, native names and short codes on every Sunimori site.
+languages = [('en','English','EN'),('zh-Hans','简体中文','简中'),('zh-Hant','繁體中文','繁中'),('ja','日本語','JA'),('ko','한국어','KO'),('es','Español','ES'),('fr','Français','FR'),('de','Deutsch','DE'),('pt-BR','Português (Brasil)','PT'),('it','Italiano','IT'),('ru','Русский','RU'),('ar','العربية','AR')]
+# A disclosure button and a two-column list filled top to bottom. The list stays left-to-right, so English
+# is always top-left; app.js handles opening, keyboard movement and the current language.
+language_items = ''.join(f'<button type="button" lang="{code}" data-language="{code}" data-short="{short}" aria-current="{str(code == "en").lower()}"><span dir="auto">{name}</span>{check}</button>' for code,name,short in languages)
+switcher = f'<div class="locale"><button id="language" type="button" aria-expanded="false" aria-controls="languages" aria-label="Language: English">{globe}<span class="language-current">EN</span>{chevron}</button><div id="languages" class="langs" role="group" dir="ltr" aria-label="Language" data-i18n-aria="Language">{language_items}</div></div>'
 
 header = f'''<a class="skip" href="#main">{t('Skip to content')}</a>
 <header class="site-header"><div class="nav wrap"><a class="brand" href="/" aria-label="Kotobaia"><img src="/assets/kotobaia-icon-small.png" width="42" height="42" alt="">Kotobaia</a>
 <nav id="site-nav" aria-label="Kotobaia"><a href="/#experience">{t('Discover the app')}</a><a href="/support/">{t('Support')}</a><a href="https://sunimori.com/">Sunimori {arrow}</a></nav>
-<div class="nav-actions"><button class="language-open" aria-haspopup="dialog" aria-controls="language-dialog" aria-label="Choose a display language" data-i18n-aria="Choose a display language">{globe}<span class="language-current">EN</span></button><a class="nav-contact" href="mailto:support@sunimori.com?subject=Kotobaia%20Support">{t('Get in touch')} {arrow}</a><button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" data-i18n-aria="Open navigation"><span></span><span></span></button></div></div></header>
-<dialog id="language-dialog" aria-labelledby="language-title"><div class="dialog-top"><h2 id="language-title">{t('Choose a display language')}</h2><button class="dialog-close" aria-label="Close" data-i18n-aria="Close">×</button></div><div class="language-grid">{''.join(f'<button data-language="{code}" aria-pressed="false"><span lang="{code}" dir="auto">{name}</span><small>{eng}</small><span class="language-check" aria-hidden="true">✓</span></button>' for code,name,eng in languages)}</div></dialog>'''
+<div class="nav-actions">{switcher}<a class="nav-contact" href="mailto:support@sunimori.com?subject=Kotobaia%20Support">{t('Get in touch')} {arrow}</a><button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" data-i18n-aria="Open navigation"><span></span><span></span></button></div></div></header>'''
 
-footer = f'''<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/"><img src="/assets/kotobaia-icon-small.png" alt="" width="38" height="38">Kotobaia</a>{t('A Sunimori app.','p')}</div><div class="footer-links"><a href="/support/">{t('Support')}</a><a href="/privacy/">{t('Privacy policy')}</a><a href="/terms/">{t('Terms of use')}</a><button class="language-open" aria-haspopup="dialog" aria-controls="language-dialog">{globe}{t('Language')}</button></div></div><div class="footer-bottom"><span>© 2026 Sunimori</span><a href="/website-privacy/">{t('Website privacy')}</a><a href="mailto:support@sunimori.com?subject=Kotobaia%20Support">support@sunimori.com {arrow}</a></div></div></footer>'''
+# The footer button opens the same menu in the sticky header.
+footer = f'''<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="/"><img src="/assets/kotobaia-icon-small.png" alt="" width="38" height="38">Kotobaia</a>{t('A Sunimori app.','p')}</div><div class="footer-links"><a href="/support/">{t('Support')}</a><a href="/privacy/">{t('Privacy policy')}</a><a href="/terms/">{t('Terms of use')}</a><button class="footer-language" type="button" aria-expanded="false" aria-controls="languages">{globe}{t('Language')}</button></div></div><div class="footer-bottom"><span>© 2026 Sunimori</span><a href="/website-privacy/">{t('Website privacy')}</a><a href="mailto:support@sunimori.com?subject=Kotobaia%20Support">support@sunimori.com {arrow}</a></div></div></footer>'''
 
 def page(route, title, description, content, body_class='', head_extra=''):
     canonical = 'https://kotobaia.com' + route
     filename = DIST / (route.lstrip('/') + 'index.html')
     if route == '/404.html': filename = DIST / '404.html'
     filename.parent.mkdir(parents=True, exist_ok=True)
-    filename.write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(description,quote=True)}"><meta name="theme-color" content="#f6f8fc"><link rel="canonical" href="{canonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kotobaia"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(description,quote=True)}"><meta property="og:url" content="{canonical}"><link rel="icon" href="/assets/kotobaia-icon-small.png" type="image/png"><link rel="stylesheet" href="/style.css?v=2"><script defer src="/locales.js?v=1"></script><script defer src="/app.js?v=1"></script>{head_extra}</head><body class="{body_class}">{header}<main id="main">{content}</main>{footer}</body></html>''')
+    filename.write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(description,quote=True)}"><meta name="theme-color" content="#f6f8fc"><link rel="canonical" href="{canonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kotobaia"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(description,quote=True)}"><meta property="og:url" content="{canonical}"><link rel="icon" href="/assets/kotobaia-icon-small.png" type="image/png"><link rel="stylesheet" href="/style.css?v=3"><script defer src="/locales.js?v=1"></script><script defer src="/app.js?v=2"></script>{head_extra}</head><body class="{body_class}">{header}<main id="main">{content}</main>{footer}</body></html>''', encoding='utf-8')
 
 panels = [
     ('words','Your words','Start with something useful.','Build a collection of words you want to use. Hear them, follow the pronunciation, and find meaning in the example.','app-words.png','The Kotobaia vocabulary screen, showing pronunciation, meaning and an example sentence.','ありがとう','arigatō'),
@@ -58,7 +65,7 @@ for route,title,description in [
     ('terms','Kotobaia Terms of Use','Kotobaia app license, subscriptions, service access and AI content.'),
     ('website-privacy','Kotobaia Website Privacy','Privacy information for this website and your language preferences.'),
 ]:
-    article=(ROOT/'content'/f'{route}.html').read_text()
+    article=(ROOT/'content'/f'{route}.html').read_text(encoding='utf-8')
     page('/'+route+'/',title,description,'<div class="wrap document-wrap">'+article+'</div>','document-page')
     routes.append(('/'+route+'/',title))
 not_found=f'<div class="wrap not-found"><p class="eyebrow">404 / KOTOBAIA</p><h1>{t("Page not found")}</h1><a class="button" href="/">Kotobaia {arrow}</a></div>'
@@ -85,15 +92,15 @@ association = {'applinks': {'details': [{'appIDs': ['96S67W899L.com.sunimori.kot
     {'/': '/f/*', 'comment': 'Friend invites'},
 ]}]}}
 (DIST/'.well-known').mkdir(exist_ok=True)
-(DIST/'.well-known'/'apple-app-site-association').write_text(json.dumps(association, indent=2)+'\n')
-(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://kotobaia.com/sitemap.xml\n')
-(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>https://kotobaia.com{route}</loc></url>' for route,_ in routes)+'</urlset>\n')
+(DIST/'.well-known'/'apple-app-site-association').write_text(json.dumps(association, indent=2)+'\n', encoding='utf-8')
+(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://kotobaia.com/sitemap.xml\n', encoding='utf-8')
+(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>https://kotobaia.com{route}</loc></url>' for route,_ in routes)+'</urlset>\n', encoding='utf-8')
 (DIST/'.nojekyll').touch()
-base=(ROOT/'content/base-locales.js').read_text().strip().removeprefix('window.SUNIMORI_TRANSLATIONS = ').removesuffix(';')
+base=(ROOT/'content/base-locales.js').read_text(encoding='utf-8').strip().removeprefix('window.SUNIMORI_TRANSLATIONS = ').removesuffix(';')
 dictionaries=json.loads(base)
 extra=ROOT/'content/translations.json'
 if extra.exists():
-    additions=json.loads(extra.read_text())
+    additions=json.loads(extra.read_text(encoding='utf-8'))
     for locale in dictionaries: dictionaries[locale].update(additions[locale])
-(DIST/'locales.js').write_text('window.KOTOBAIA_TRANSLATIONS = '+json.dumps(dictionaries,ensure_ascii=False,separators=(',',':'))+';\n')
+(DIST/'locales.js').write_text('window.KOTOBAIA_TRANSLATIONS = '+json.dumps(dictionaries,ensure_ascii=False,separators=(',',':'))+';\n', encoding='utf-8')
 print('Built Kotobaia homepage, four supporting pages, share/invite pages, 404, sitemap, app-site association and translations.')
